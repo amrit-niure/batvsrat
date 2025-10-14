@@ -1,0 +1,10 @@
+cleaning_date: 2025-10-14 19:54:52
+original_shape_df1: (907, 12)
+final_shape_df1: (906, 22)
+original_shape_df2: (2123, 7)
+final_shape_df2: (2111, 12)
+records_removed_df1: 1
+records_removed_df2: 12
+season_coding: 0 = winter, 1 = spring
+interaction_type_coding: no_rat, predation_fear, risk_no_reward, uncertain, competition_success, competition_aggressive
+rat_presence_intensity_coding: none=0min, low=1-5min, medium=6-15min, high=16-30min
