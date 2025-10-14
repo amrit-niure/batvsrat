@@ -1,3 +1,3 @@
 Season,Train_R2_Score,Test_R2_Score,CV_R2_Score,Train_Samples,Test_Samples,Significant_Features
-Winter,0.5723523859925778,0.20336676363106898,0.29138153235409125,120.80000000000001,30.200000000000003,"['risk_reward_interaction', 'caution_level']"
-Spring,0.3390802313379002,0.29315062714027906,0.2983122971992088,604.0,151.0,"['rat_present', 'risk', 'rat_time_interaction', 'risk_reward_interaction', 'rat_risk_interaction', 'success_rate', 'caution_level', 'is_late_night']"
+Winter,0.5725521445936022,0.20032330932035802,0.2750730531281966,120,30,"['risk_reward_interaction', 'caution_level']"
+Spring,0.3417615868245727,0.3027445217112219,0.29864581038104204,604,151,"['rat_present', 'risk', 'rat_time_interaction', 'risk_reward_interaction', 'rat_risk_interaction', 'risk_squared', 'success_rate', 'caution_level', 'is_late_night']"
