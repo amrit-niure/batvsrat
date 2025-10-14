@@ -1,0 +1,3 @@
+Season,R2_Score,CV_R2_Score,Sample_Size,Significant_Features
+Winter,0.4921524351998361,0.39683237274370275,151,"['risk_reward_interaction', 'caution_level']"
+Spring,0.3351003326680235,0.26033104549977065,755,"['rat_present', 'risk', 'rat_time_interaction', 'risk_reward_interaction', 'rat_risk_interaction', 'success_rate', 'caution_level', 'is_late_night']"
